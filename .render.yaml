@@ -1,0 +1,4 @@
+services:
+  - type: web
+    name: laravel-server
+    runtime: docker
